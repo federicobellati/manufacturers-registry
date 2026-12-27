@@ -1,0 +1,50 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix org: <http://www.w3.org/ns/org#>.
+@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix dcat: <http://www.w3.org/ns/dcat#>.
+@prefix prov: <http://www.w3.org/ns/prov#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix sapman: <https://w3id.org/cnr-ismar/sap/manufacturer/1.0.0/>.
+@prefix manreg: <https://w3id.org/cnr-ismar/manufacturers-registry/>.
+
+manreg:ore-offshore a org:Organization, foaf:Organization;
+    dcterms:identifier "ore-offshore";
+    foaf:name "ORE Offshore";
+    foaf:homepage <http://www.ore.com>;
+    vcard:hasEmail <mailto:sales@ore.com>;
+    foaf:phone <tel:+1-508-291-0960>;
+    vcard:hasAddress [
+  a vcard:Address;
+  vcard:street-address "4 Little Brook Road";
+  vcard:locality "West Wareham";
+  vcard:region "MA";
+  vcard:postal-code "02576";
+  vcard:country-name "United States"
+].
+
+<https://w3id.org/cnr-ismar/manufacturers-registry/ore-offshore.ttl> dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    dcat:contactPoint [
+  a vcard:Individual;
+  vcard:hasEmail <mailto:alessandro.oggioni@cnr.it>;
+  vcard:fn "Alessandro Oggioni"
+];
+    dcterms:publisher [
+  a foaf:Organization, prov:Agent, prov:Organization;
+  foaf:name "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche";
+  owl:sameAs <https://ror.org/02hdf6119>
+];
+    dcterms:rights "The licence (dcterms:license) applies to this metadata record only; "@en;
+    dcterms:accessRights <http://publications.europa.eu/resource/authority/access-right/PUBLIC>;
+    dcterms:conformsTo <https://w3id.org/cnr-ismar/sap/manufacturer/1.0.0/>;
+    dcterms:creator <https://orcid.org/0000-0002-7997-219X>;
+    dcat:version "1.0.0";
+    dcterms:created "2026-12-22T16:34:41.000Z"^^xsd:dateTime;
+    dcterms:modified "2026-12-22T16:34:41.000Z"^^xsd:dateTime;
+    dcterms:source <https://www.esonetyellowpages.com>;
+    rdfs:seeAlso <https://w3id.org/cnr-ismar/sap/manufacturer/1.0.0/profile.ttl>.
